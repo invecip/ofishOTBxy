@@ -1,0 +1,22 @@
+```python
+import random
+
+# Tạo một list chứa các số ngẫu nhiên từ 1 đến 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+
+# In ra các số chia hết cho 5 trong list
+divisible_by_5 = [num for num in random_numbers if num % 5 == 0]
+print(divisible_by_5)
+
+# Sắp xếp list theo thứ tự giảm dần
+random_numbers.sort(reverse=True)
+print(random_numbers)
+
+# Tính tổng các số trong list
+total = sum(random_numbers)
+print(total)
+
+# Tạo một dictionary chứa các số và bình phương của chúng
+squared_numbers = {num: num ** 2 for num in random_numbers}
+print(squared_numbers)
+```
